@@ -1,0 +1,6 @@
+Generated sample outputs:
+- server.log: 20-line sample server log
+- report.txt: log statistics and top-five frequent message words
+- audit.txt: execution timestamp
+- students.csv: 12 sample student records
+- cleaned_students.json, cleaned_students.xml, student_report.html: ETL exports (threshold 60)

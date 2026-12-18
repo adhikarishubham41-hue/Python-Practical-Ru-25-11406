@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1001,2026-01-02,North,Tech,Mouse,2.0,500.0,1000.0
+1002,2026-01-03,South,Office,Chair,1.0,2500.0,2500.0
+1003,2026-01-04,East,Tech,Keyboard,2.0,800.0,1600.0
+1004,2026-01-05,West,Office,Desk,1.0,5000.0,5000.0
+1005,2026-01-06,North,Tech,Monitor,2.0,7000.0,14000.0
+1006,2026-01-07,South,Office,Pen,10.0,20.0,200.0
+1007,2026-01-08,East,Tech,Webcam,2.0,1500.0,3000.0
+1008,2026-01-09,West,Office,Lamp,3.0,1500.0,4500.0
+1009,2026-01-10,North,Tech,Speaker,1.0,2200.0,2200.0
+1010,2026-01-11,South,Office,Notebook,5.0,100.0,500.0
+1011,2026-01-12,East,Tech,SSD,1.0,4500.0,4500.0
+1012,2026-01-13,West,Office,Table,1.0,3500.0,3500.0
+1013,2026-01-14,North,Tech,Mouse,4.0,500.0,2000.0
+1014,2026-01-15,South,Office,Stapler,2.0,300.0,600.0
+1015,2026-01-16,East,Tech,Headset,2.0,1800.0,3600.0
+1003,2026-01-04,East,Tech,Keyboard,3.0,800.0,2400.0
